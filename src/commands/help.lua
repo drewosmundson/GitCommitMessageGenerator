@@ -11,6 +11,5 @@ return {
         for name, command in pairs(app.commands) do
             print(string.format("  %-10s %s", name, command.description or ""))
         end
-
     end
 }
